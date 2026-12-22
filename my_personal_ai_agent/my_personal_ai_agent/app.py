@@ -18,9 +18,10 @@ with st.sidebar:
         type="password",
         help="লোকাল ব্যবহারে এখানে API key দিন। অনলাইনে হলে Streamlit Secrets ব্যবহার করুন।"
     )
+
     model = st.selectbox(
         "AI Model",
-        ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"],
+        ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"],
         index=0
     )
     st.divider()
